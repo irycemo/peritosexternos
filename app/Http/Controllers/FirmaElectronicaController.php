@@ -2,8 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use App\Exceptions\GeneralException;
-use App\Models\User;
 use Imagick;
 use App\Models\File;
 use App\Models\Avaluo;
