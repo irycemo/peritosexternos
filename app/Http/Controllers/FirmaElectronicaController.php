@@ -58,13 +58,13 @@ class FirmaElectronicaController extends Controller
             'predio' => $avaluo->predio,
             'qr' => $qr,
             'firma_electronica' => $firma_electronica,
-            'fachada' => $avaluo->fachada(),
-            'foto2' => $avaluo->foto2(),
-            'foto3' => $avaluo->foto3(),
-            'foto4' => $avaluo->foto4(),
-            'macrolocalizacion' => $avaluo->macrolocalizacion(),
-            'microlocalizacion' => $avaluo->microlocalizacion(),
-            'poligonoImagen' => $avaluo->poligonoImagen(),
+            'fachada' => $avaluo->fachadaUrl(),
+            'foto2' => $avaluo->foto2Url(),
+            'foto3' => $avaluo->foto3Url(),
+            'foto4' => $avaluo->foto4Url(),
+            'macrolocalizacion' => $avaluo->macrolocalizacionUrl(),
+            'microlocalizacion' => $avaluo->microlocalizacionUrl(),
+            'poligonoImagen' => $avaluo->poligonoImagenUrl(),
         ]);
 
         $pdf->render();
@@ -95,13 +95,13 @@ class FirmaElectronicaController extends Controller
             'predio' => $firma_electronica->avaluo->predio,
             'avaluo' => $object->avaluo,
             'firma_electronica' => $firma_electronica,
-            'fachada' => $firma_electronica->avaluo->fachada(),
-            'foto2' => $firma_electronica->avaluo->foto2(),
-            'foto3' => $firma_electronica->avaluo->foto3(),
-            'foto4' => $firma_electronica->avaluo->foto4(),
-            'macrolocalizacion' => $firma_electronica->avaluo->macrolocalizacion(),
-            'microlocalizacion' => $firma_electronica->avaluo->microlocalizacion(),
-            'poligonoImagen' => $firma_electronica->avaluo->poligonoImagen(),
+            'fachada' => $firma_electronica->avaluo->fachadaUrl(),
+            'foto2' => $firma_electronica->avaluo->foto2Url(),
+            'foto3' => $firma_electronica->avaluo->foto3Url(),
+            'foto4' => $firma_electronica->avaluo->foto4Url(),
+            'macrolocalizacion' => $firma_electronica->avaluo->macrolocalizacionUrl(),
+            'microlocalizacion' => $firma_electronica->avaluo->microlocalizacionUrl(),
+            'poligonoImagen' => $firma_electronica->avaluo->poligonoImagenUrl(),
         ]);
 
         $pdf->render();
@@ -132,13 +132,13 @@ class FirmaElectronicaController extends Controller
             'predio' => $firma_electronica->avaluo->predio,
             'avaluo' => $object->avaluo,
             'firma_electronica' => $firma_electronica,
-            'fachada' => $firma_electronica->avaluo->fachada(),
-            'foto2' => $firma_electronica->avaluo->foto2(),
-            'foto3' => $firma_electronica->avaluo->foto3(),
-            'foto4' => $firma_electronica->avaluo->foto4(),
-            'macrolocalizacion' => $firma_electronica->avaluo->macrolocalizacion(),
-            'microlocalizacion' => $firma_electronica->avaluo->microlocalizacion(),
-            'poligonoImagen' => $firma_electronica->avaluo->poligonoImagen(),
+            'fachada' => $firma_electronica->avaluo->fachadaUrl(),
+            'foto2' => $firma_electronica->avaluo->foto2Url(),
+            'foto3' => $firma_electronica->avaluo->foto3Url(),
+            'foto4' => $firma_electronica->avaluo->foto4Url(),
+            'macrolocalizacion' => $firma_electronica->avaluo->macrolocalizacionUrl(),
+            'microlocalizacion' => $firma_electronica->avaluo->microlocalizacionUrl(),
+            'poligonoImagen' => $firma_electronica->avaluo->poligonoImagenUrl(),
         ]);
 
         $pdf->render();

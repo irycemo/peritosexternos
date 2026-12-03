@@ -22,9 +22,9 @@
 
                     @if($predio)
 
-                        <a href="{{ $avaluo->fachada() }}" data-lightbox="imagen" data-title="Fachada">
+                        <a href="{{ $avaluo->fachadaUrl() }}" data-lightbox="imagen" data-title="Fachada">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->fachada() }}" alt="Fachada">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->fachadaUrl() }}" alt="Fachada">
 
                         </a>
 
@@ -71,9 +71,9 @@
 
                     @if($predio)
 
-                        <a href="{{ $avaluo->foto2() }}" data-lightbox="imagen" data-title="Foto 2">
+                        <a href="{{ $avaluo->foto2Url() }}" data-lightbox="imagen" data-title="Foto 2">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto2() }}" alt="Foto 2">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto2Url() }}" alt="Foto 2">
 
                         </a>
 
@@ -120,9 +120,9 @@
 
                     @if($predio)
 
-                        <a href="{{ $avaluo->foto3() }}" data-lightbox="imagen" data-title="Foto 3">
+                        <a href="{{ $avaluo->foto3Url() }}" data-lightbox="imagen" data-title="Foto 3">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto3() }}" alt="Foto 3">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto3Url() }}" alt="Foto 3">
 
                         </a>
 
@@ -169,9 +169,9 @@
 
                     @if($predio)
 
-                        <a href="{{  $avaluo->foto4() }}" data-lightbox="imagen" data-title="Foto 4">
+                        <a href="{{  $avaluo->foto4Url() }}" data-lightbox="imagen" data-title="Foto 4">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto4() }}" alt="Foto 4">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto4Url() }}" alt="Foto 4">
 
                         </a>
 
@@ -218,9 +218,9 @@
 
                       @if($predio)
 
-                        <a href="{{ $avaluo->macrolocalizacion() }}" data-lightbox="imagen" data-title="Macrolocalización">
+                        <a href="{{ $avaluo->macrolocalizacionUrl() }}" data-lightbox="imagen" data-title="Macrolocalización">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->macrolocalizacion() }}" alt="Macrolocalización">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->macrolocalizacionUrl() }}" alt="Macrolocalización">
 
                         </a>
 
@@ -267,9 +267,9 @@
 
                     @if($predio)
 
-                        <a href="{{ $avaluo->microlocalizacion() }}" data-lightbox="imagen" data-title="Microlocalización">
+                        <a href="{{ $avaluo->microlocalizacionUrl() }}" data-lightbox="imagen" data-title="Microlocalización">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->microlocalizacion() }}" alt="Microlocalización">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->microlocalizacionUrl() }}" alt="Microlocalización">
 
                         </a>
 
@@ -316,9 +316,9 @@
 
                     @if($predio)
 
-                        <a href="{{ $avaluo->poligonoImagen() }}" data-lightbox="imagen" data-title="Representación del poligono">
+                        <a href="{{ $avaluo->poligonoImagenUrl() }}" data-lightbox="imagen" data-title="Representación del poligono">
 
-                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->poligonoImagen() }}" alt="Representación del poligono">
+                            <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->poligonoImagenUrl() }}" alt="Representación del poligono">
 
                         </a>
 
@@ -353,9 +353,9 @@
 
                 <div class="mb-3  border border-gray-300 rounded-lg p-3">
 
-                    @if($predio?->avaluo->poligonoDwg())
+                    @if($predio?->avaluo->poligonoDwg)
 
-                        <x-link-blue class="w-fit mx-auto" href="{{ $avaluo->poligonoDwg() }}" target="_blank">Ver archivo</x-link-blue>
+                        <x-link-blue class="w-fit mx-auto" href="{{ $avaluo->poligonoDwgUrl() }}" target="_blank">Ver archivo</x-link-blue>
 
                     @endif
 
@@ -378,9 +378,9 @@
 
                 <div class=" border border-gray-300 rounded-lg p-3">
 
-                    @if($predio?->avaluo->anexo())
+                    @if($predio?->avaluo->anexo)
 
-                        <x-link-blue class="w-fit mx-auto" href="{{ $avaluo->anexo() }}" target="_blank">Ver archivo</x-link-blue>
+                        <x-link-blue class="w-fit mx-auto" href="{{ $avaluo->anexoUrl() }}" target="_blank">Ver archivo</x-link-blue>
 
                     @endif
 

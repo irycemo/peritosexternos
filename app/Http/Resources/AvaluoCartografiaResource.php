@@ -20,7 +20,7 @@ class AvaluoCartografiaResource extends JsonResource
             'año' => $this->año,
             'folio' => $this->folio,
             'usuario' => $this->usuario,
-            'cartografia' => $this->poligonoDwg(),
+            'cartografia' => $this->poligonoDwgUrl(),
             'valuador' => $this->creadoPor->name,
             'requerimientos' => RequerimientoResource::collection($this->requerimientos)
         ];

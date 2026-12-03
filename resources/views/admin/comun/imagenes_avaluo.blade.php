@@ -8,8 +8,8 @@
 
             <strong>Fachada</strong>
 
-            <a href="{{ $avaluo->fachada() }}" data-lightbox="imagen" data-title="Fachada">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->fachada() }}" alt="Fachada">
+            <a href="{{ $avaluo->fachadaUrl() }}" data-lightbox="imagen" data-title="Fachada">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->fachadaUrl() }}" alt="Fachada">
             </a>
 
         </div>
@@ -18,8 +18,8 @@
 
             <strong>Foto</strong>
 
-            <a href="{{ $avaluo->foto2() }}" data-lightbox="imagen" data-title="Foto 2">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto2() }}" alt="Foto 2">
+            <a href="{{ $avaluo->foto2Url() }}" data-lightbox="imagen" data-title="Foto 2">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto2Url() }}" alt="Foto 2">
             </a>
 
         </div>
@@ -28,8 +28,8 @@
 
             <strong>Foto</strong>
 
-            <a href="{{ $avaluo->foto3() }}" data-lightbox="imagen" data-title="Foto 3">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto3() }}" alt="Foto 3">
+            <a href="{{ $avaluo->foto3Url() }}" data-lightbox="imagen" data-title="Foto 3">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto3Url() }}" alt="Foto 3">
             </a>
 
         </div>
@@ -38,8 +38,8 @@
 
             <strong>Foto</strong>
 
-            <a href="{{ $avaluo->foto4() }}" data-lightbox="imagen" data-title="Foto 4">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto4() }}" alt="Foto 4">
+            <a href="{{ $avaluo->foto4Url() }}" data-lightbox="imagen" data-title="Foto 4">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->foto4Url() }}" alt="Foto 4">
             </a>
 
         </div>
@@ -48,8 +48,8 @@
 
             <strong>Macrolocalización</strong>
 
-            <a href="{{ $avaluo->macrolocalizacion() }}" data-lightbox="imagen" data-title="Macrolocalización">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->macrolocalizacion() }}" alt="Macrolocalización">
+            <a href="{{ $avaluo->macrolocalizacionUrl() }}" data-lightbox="imagen" data-title="Macrolocalización">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->macrolocalizacionUrl() }}" alt="Macrolocalización">
             </a>
 
         </div>
@@ -58,8 +58,8 @@
 
             <strong>Microlocalización</strong>
 
-            <a href="{{ $avaluo->microlocalizacion() }}" data-lightbox="imagen" data-title="Microlocalización">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->microlocalizacion() }}" alt="Microlocalización">
+            <a href="{{ $avaluo->microlocalizacionUrl() }}" data-lightbox="imagen" data-title="Microlocalización">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->microlocalizacionUrl() }}" alt="Microlocalización">
             </a>
 
         </div>
@@ -68,8 +68,8 @@
 
             <strong>Imágen del poligono</strong>
 
-            <a href="{{ $avaluo->poligonoImagen() }}" data-lightbox="imagen" data-title="Imágen del poligono">
-                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->poligonoImagen() }}" alt="Imágen del poligono">
+            <a href="{{ $avaluo->poligonoImagenUrl() }}" data-lightbox="imagen" data-title="Imágen del poligono">
+                <img class="h-20 w-20 mx-auto my-3" src="{{ $avaluo->poligonoImagenUrl() }}" alt="Imágen del poligono">
             </a>
 
         </div>

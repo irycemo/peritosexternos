@@ -10,9 +10,9 @@
 
     <div class="bg-white p-4 rounded-lg w-full shadow-lg mb-5 overflow-x-auto flex justify-between gap-5">
 
-        @if($avaluo->anexo())
+        @if($avaluo->anexo)
 
-            <x-link-blue href="{{ $avaluo->anexo() }}" target="_blank">
+            <x-link-blue href="{{ $avaluo->anexoUrl() }}" target="_blank">
 
                 <img wire:loading wire:target="verTramiteAviso" class="h-4 mr-1" src="{{ asset('storage/img/loading3.svg') }}" alt="Loading">
 

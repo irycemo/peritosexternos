@@ -100,56 +100,70 @@ class Avaluo extends Model implements Auditable
     }
 
     public function fachada(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'fachada');
+    }
 
-        $fachada = $this->imagenes()->where('descripcion', 'fachada')->first();
+    public function fachadaUrl(){
 
-        return $fachada
-            ? $fachada->getLink()
+        return $this->fachada
+            ? $this->fachada->getLink()
             : Storage::disk('public')->url('img/escudo_guinda.png');
 
     }
 
     public function foto2(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'foto2');
+    }
 
-        $foto2 = $this->imagenes()->where('descripcion', 'foto2')->first();
+    public function foto2Url(){
 
-        return $foto2
-            ? $foto2->getLink()
+        return $this->foto2
+            ? $this->foto2->getLink()
             : Storage::disk('public')->url('img/logo.png');
 
     }
 
     public function foto3(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'foto3');
+    }
 
-        $foto3 = $this->imagenes()->where('descripcion', 'foto3')->first();
+    public function foto3Url(){
 
-        return $foto3
-            ? $foto3->getLink()
+        return $this->foto3
+            ? $this->foto3->getLink()
             : Storage::disk('public')->url('img/logo.png');
 
     }
 
     public function foto4(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'foto4');
+    }
 
-        $foto4 = $this->imagenes()->where('descripcion', 'foto4')->first();
+    public function foto4Url(){
 
-        return $foto4
-            ? $foto4->getLink()
+        return $this->foto4
+            ? $this->foto4->getLink()
             : Storage::disk('public')->url('img/logo.png');
 
     }
 
     public function macrolocalizacion(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'macrolocalizacion');
+    }
 
-        $macrolocalizacion = $this->imagenes()->where('descripcion', 'macrolocalizacion')->first();
+    public function macrolocalizacionUrl(){
 
-        return $macrolocalizacion
-                ? $macrolocalizacion->getLink()
+        return $this->macrolocalizacion
+                ? $this->macrolocalizacion->getLink()
                 : Storage::disk('public')->url('img/logo.png');
 
     }
 
     public function microlocalizacion(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'microlocalizacion');
+    }
+
+    public function microlocalizacionUrl(){
 
         $microlocalizacion = $this->imagenes()->where('descripcion', 'microlocalizacion')->first();
 
@@ -160,6 +174,10 @@ class Avaluo extends Model implements Auditable
     }
 
     public function poligonoImagen(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'poligonoImagen');
+    }
+
+    public function poligonoImagenUrl(){
 
         $poligonoImagen = $this->imagenes()->where('descripcion', 'poligonoImagen')->first();
 
@@ -170,6 +188,10 @@ class Avaluo extends Model implements Auditable
     }
 
     public function poligonoDwg(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'poligonoDwg');
+    }
+
+    public function poligonoDwgUrl(){
 
         $poligonoDwg = $this->imagenes()->where('descripcion', 'poligonoDwg')->first();
 
@@ -178,6 +200,10 @@ class Avaluo extends Model implements Auditable
     }
 
     public function anexo(){
+        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'anexo');
+    }
+
+    public function anexoUrl(){
 
         $anexo = $this->imagenes()->where('descripcion', 'anexo')->first();
 
@@ -190,9 +216,7 @@ class Avaluo extends Model implements Auditable
     }
 
     public function folioAvaluo(){
-
         return $this->año . '-' . $this->folio . '-' . $this->usuario;
-
     }
 
 }
