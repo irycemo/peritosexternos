@@ -61,7 +61,12 @@ class Imagenes extends Component
     #[On('cargarAvaluo')]
     public function cargarAvaluo($id){
 
-        $this->avaluo = Avaluo::find($id);
+        $this->avaluo = Avaluo::with(
+                                 'fachada', 'foto2', 'foto3', 'foto4',
+                                 'macrolocalizacion', 'microlocalizacion',
+                                 'poligonoImagen', 'poligonoDwg', 'anexo'
+                                )
+                                ->find($id);
 
         $this->predio = $this->avaluo->predio;
 

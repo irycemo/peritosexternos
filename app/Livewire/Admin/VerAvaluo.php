@@ -41,6 +41,11 @@ class VerAvaluo extends Component
 
     public function mount(){
 
+        $this->avaluo->load('fachada', 'foto2', 'foto3', 'foto4',
+                            'macrolocalizacion', 'microlocalizacion',
+                            'poligonoImagen', 'poligonoDwg', 'anexo'
+                        );
+
         $this->predio = $this->avaluo->predio;
 
         $this->predio->load('propietarios.persona');
