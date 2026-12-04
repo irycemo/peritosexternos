@@ -52,6 +52,11 @@ class FirmaElectronicaController extends Controller
 
         $pdf = null;
 
+        $avaluo->load('fachada', 'foto2', 'foto3', 'foto4',
+                            'macrolocalizacion', 'microlocalizacion',
+                            'poligonoImagen', 'poligonoDwg', 'anexo'
+                        );
+
         $pdf = Pdf::loadView('avaluos.avaluo', [
             'datos_control' => $datos_control,
             'avaluo' => $object->avaluo,
@@ -89,6 +94,11 @@ class FirmaElectronicaController extends Controller
 
         $qr = $this->generadorQr($firma_electronica->uuid);
 
+        $firma_electronica->avaluo->load('fachada', 'foto2', 'foto3', 'foto4',
+                            'macrolocalizacion', 'microlocalizacion',
+                            'poligonoImagen', 'poligonoDwg', 'anexo'
+                        );
+
         $pdf = Pdf::loadView('avaluos.avaluo', [
             'datos_control' => $object->datos_control,
             'qr' => $qr,
@@ -125,6 +135,11 @@ class FirmaElectronicaController extends Controller
         $object = json_decode($firma_electronica->cadena_original);
 
         $qr = $this->generadorQr($firma_electronica->uuid);
+
+        $firma_electronica->avaluo->load('fachada', 'foto2', 'foto3', 'foto4',
+                            'macrolocalizacion', 'microlocalizacion',
+                            'poligonoImagen', 'poligonoDwg', 'anexo'
+                        );
 
         $pdf = Pdf::loadView('avaluos.avaluo', [
             'datos_control' => $object->datos_control,
