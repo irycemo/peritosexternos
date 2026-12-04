@@ -4,12 +4,10 @@ namespace App\Livewire\Valuacion;
 
 use App\Models\File;
 use App\Models\Avaluo;
-use App\Models\Predio;
 use Livewire\Component;
 use Illuminate\Support\Str;
 use Livewire\Attributes\On;
 use Livewire\WithFileUploads;
-use Illuminate\Validation\Rule;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Storage;
@@ -205,7 +203,12 @@ class Imagenes extends Component
 
         if($this->avaluo_id){
 
-            $this->avaluo = Avaluo::find($this->avaluo_id);
+            $this->avaluo = Avaluo::with(
+                                 'fachada', 'foto2', 'foto3', 'foto4',
+                                 'macrolocalizacion', 'microlocalizacion',
+                                 'poligonoImagen', 'poligonoDwg', 'anexo'
+                                )
+                                ->find($this->avaluo_id);
 
             $this->predio = $this->avaluo->predio;
 
