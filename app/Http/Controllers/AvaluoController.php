@@ -17,16 +17,21 @@ class AvaluoController extends Controller
         $datos_control->impreso_por = auth()->user()->name;
         $datos_control->impreso_en = now()->format('d/m/Y H:i:s');
 
+        $predio->avaluo->load('fachada', 'foto2', 'foto3', 'foto4',
+                            'macrolocalizacion', 'microlocalizacion',
+                            'poligonoImagen', 'poligonoDwg', 'anexo'
+                        );
+
         $pdf = Pdf::loadView('avaluos.avaluo', [
             'datos_control' => $datos_control,
             'predio' => $predio,
-            'fachada' => $predio->avaluo->fachada(),
-            'foto2' => $predio->avaluo->foto2(),
-            'foto3' => $predio->avaluo->foto3(),
-            'foto4' => $predio->avaluo->foto4(),
-            'macrolocalizacion' => $predio->avaluo->macrolocalizacion(),
-            'microlocalizacion' => $predio->avaluo->microlocalizacion(),
-            'poligonoImagen' => $predio->avaluo->poligonoImagen(),
+            'fachada' => $predio->avaluo->fachadaUrl(),
+            'foto2' => $predio->avaluo->foto2Url(),
+            'foto3' => $predio->avaluo->foto3Url(),
+            'foto4' => $predio->avaluo->foto4Url(),
+            'macrolocalizacion' => $predio->avaluo->macrolocalizacionUrl(),
+            'microlocalizacion' => $predio->avaluo->microlocalizacionUrl(),
+            'poligonoImagen' => $predio->avaluo->poligonoImagenUrl(),
         ]);
 
         $pdf->render();
