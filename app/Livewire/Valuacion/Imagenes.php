@@ -72,9 +72,7 @@ class Imagenes extends Component
 
     public function procesarImagen($imagen, $descripcion){
 
-        $file = $this->avaluo->imagenes()
-                        ->where('descripcion' , $descripcion)
-                        ->first();
+        $file = $this->avaluo->{$descripcion};
 
         $url = Str::random(40) . '.' . $imagen->getClientOriginalExtension();
 
