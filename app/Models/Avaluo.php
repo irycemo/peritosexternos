@@ -100,7 +100,7 @@ class Avaluo extends Model implements Auditable
     }
 
     public function fachada(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'fachada');
+        return $this->morphOne(File::class, 'fileable')->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')->where('descripcion', 'fachada');
     }
 
     public function fachadaUrl(){
@@ -112,7 +112,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function foto2(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'foto2');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'foto2');
     }
 
     public function foto2Url(){
@@ -124,7 +126,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function foto3(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'foto3');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'foto3');
     }
 
     public function foto3Url(){
@@ -136,7 +140,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function foto4(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'foto4');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'foto4');
     }
 
     public function foto4Url(){
@@ -148,7 +154,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function macrolocalizacion(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'macrolocalizacion');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'macrolocalizacion');
     }
 
     public function macrolocalizacionUrl(){
@@ -160,7 +168,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function microlocalizacion(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'microlocalizacion');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'microlocalizacion');
     }
 
     public function microlocalizacionUrl(){
@@ -174,7 +184,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function poligonoImagen(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'poligonoImagen');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'poligonoImagen');
     }
 
     public function poligonoImagenUrl(){
@@ -188,7 +200,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function poligonoDwg(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'poligonoDwg');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'poligonoDwg');
     }
 
     public function poligonoDwgUrl(){
@@ -200,7 +214,9 @@ class Avaluo extends Model implements Auditable
     }
 
     public function anexo(){
-        return $this->morphOne(File::class, 'fileable')->where('descripcion', 'anexo');
+        return $this->morphOne(File::class, 'fileable')
+                        ->select('id', 'descripcion', 'fileable_id', 'fileable_type', 'url')
+                        ->where('descripcion', 'anexo');
     }
 
     public function anexoUrl(){
