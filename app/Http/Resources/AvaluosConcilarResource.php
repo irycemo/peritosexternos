@@ -19,7 +19,7 @@ class AvaluosConcilarResource extends JsonResource
             'año' => $this->año,
             'folio' => $this->folio,
             'usuario' => $this->usuario,
-            'valuador' => $this->creadoPor->name,
+            'valuador' => $this->creadoPor?->name,
             'cuenta_predial' => $this->predio->cuentaPredial(),
             'clave_catastral' => $this->predio->claveCatastral(),
             'lat' => $this->predio->lat,
