@@ -303,6 +303,13 @@ class AvaluoApiController extends Controller
                                         ->where('numero_registro', $validated['registro']);
                                 });
                             })
+                            ->when(
+                                    isset($validated['oficina']),
+                            function($q) use($validated){
+                                $q->whereHas('predio', function($q) use($validated){
+                                    $q->where('oficina', $validated['oficina']);
+                                });
+                            })
                             ->orderBy('id', 'desc')
                             ->paginate($validated['pagination'], ['*'], 'page', $validated['pagina']);
 
